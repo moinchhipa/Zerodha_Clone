@@ -1,0 +1,17 @@
+.signup-btn {
+    width: 30%;
+    margin: 0 auto;
+    background-color: #387ed1;
+    color: white;
+    border-radius: 3px;
+    border: none;
+    height: 45px;
+    width: 190px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.signup-btn:hover {
+    background-color: #222;
+    cursor: pointer;
+}

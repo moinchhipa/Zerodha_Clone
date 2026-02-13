@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding-top: 57px;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+a {
+  text-decoration: none;
+}
+
+.nav-link {
+  margin-left: 40px;
+}
+
+.navbar {
+  background-color: #fff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.f-links a {
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #666666;
+}
+
+.f-links a:hover {
+  color: #387ed1;
+}
+
+.icons span>i {
+  font-size: 1.3rem;
+  color: #666666;
+  margin-right: 15px;
+}
+
+.icons span>i:hover {
+  color: #387ed1;
+  cursor: pointer;
+}
+
+.bottom-f-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.bottom-f-links:hover {
+  cursor: pointer;
+}
+
+.bottom-f-links span {
+  font-size: 0.7rem;
+  margin-right: 1rem;
+  font-weight: 500;
+  color: #888888;
+}
+
+#support-hero {
+  background-color: rgb(56, 126, 209);
+  color: white;
+  height: 400px;
+}
+
+#supportWrapper a {
+  color: white;
+  text-decoration: underline;
+}
+
+#supportWrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 130px;
+}
+
+.sup-links a{
+  color: white;
+  text-decoration: underline;
+  margin-right: 15px;
+}
+
+#sup-links {
+  margin: 0 118px;
+}
+
+#fp-links a {
+  color: white;
+  text-decoration: underline;
+}
